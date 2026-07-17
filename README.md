@@ -1,10 +1,16 @@
+
 # 🚀 AlgoVisualizer: A Visual Guide to Data Structures & Algorithms
 
-An interactive web application built with React and Tailwind CSS to visualize fundamental data structures and algorithms. This project provides a hands-on learning experience with real-time animations for sorting, tree traversals, graph algorithms, and dynamic programming.
+<p align="center">
+  <img src="images/algo.png" alt="AlgoVisualizer Demo" width="1000">
+</p>
 
-**[Live Demo Hosted on Vercel](https://algovisualizer-sbpm0jp9f-sainimanav155-gmailcoms-projects.vercel.app/)** 
+<p align="center">
+An interactive web application built with <b>React</b>, <b>JavaScript</b>, <b>HTML5 Canvas</b>, and <b>Tailwind CSS</b> to visualize data structures and algorithms through real-time animations.
+</p>
+## 🌐 Live Demo
 
-![AlgoVisualizer Home Page](https://prnt.sc/L1XMW7VG_vUi) 
+https://algovisualizer-sbpm0jp9f-sainimanav155-gmailcoms-projects.vercel.app/
 
 ---
 
