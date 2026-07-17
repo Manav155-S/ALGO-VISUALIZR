@@ -2,7 +2,7 @@
 # 🚀 AlgoVisualizer: A Visual Guide to Data Structures & Algorithms
 
 <p align="center">
-  <img src="images/algo.png" alt="AlgoVisualizer Demo" width="1000">
+  <img src="image/algo.png" alt="AlgoVisualizer Demo" width="1000">
 </p>
 
 <p align="center">
